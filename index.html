@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NOVA ARENA — Gaming Redefined</title>
+<meta name="description" content="NOVA ARENA — a next-gen gaming studio and esports community. Explore our games, tournaments, and community.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- NAVBAR -->
+<header class="navbar" id="navbar">
+  <div class="container navbar-inner">
+    <a href="#home" class="logo">
+      <span class="logo-mark">◆</span> NOVA<span class="accent">ARENA</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#games">Games</a>
+      <a href="#features">Features</a>
+      <a href="#trailer">Trailer</a>
+      <a href="#tournaments">Tournaments</a>
+      <a href="#community">Community</a>
+    </nav>
+    <div class="navbar-actions">
+      <button class="btn btn-ghost">Log In</button>
+      <button class="btn btn-primary">Play Now</button>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="grid-overlay"></div>
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+  </div>
+  <div class="container hero-content">
+    <p class="eyebrow" data-reveal>◆ SEASON 4 — OUT NOW</p>
+    <h1 data-reveal>ENTER THE <span class="accent">NOVA ARENA</span></h1>
+    <p class="hero-sub" data-reveal>
+      A universe of competitive shooters, sprawling RPGs, and community-built worlds.
+      Play free. Compete globally. Own your legend.
+    </p>
+    <div class="hero-cta" data-reveal>
+      <button class="btn btn-primary btn-lg">Download Now</button>
+      <button class="btn btn-outline btn-lg" id="watchTrailerBtn">
+        <span class="play-icon">▶</span> Watch Trailer
+      </button>
+    </div>
+    <div class="hero-stats" data-reveal>
+      <div><strong data-counter="12">0</strong>M+<span>Active Players</span></div>
+      <div><strong data-counter="48">0</strong><span>Titles Live</span></div>
+      <div><strong data-counter="150">0</strong>K<span>Peak Concurrent</span></div>
+      <div><strong data-counter="24">0</strong>/7<span>Live Servers</span></div>
+    </div>
+  </div>
+  <div class="scroll-indicator"><span></span></div>
+</section>
+
+<!-- GAMES -->
+<section class="games" id="games">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">◆ OUR LINEUP</p>
+      <h2>Featured Games</h2>
+      <p class="section-sub">From tactical shooters to open-world adventures — find your next obsession.</p>
+    </div>
+    <div class="game-grid">
+      <article class="game-card game-card--wide" style="--tint:#7c3aed">
+        <div class="game-card-media"></div>
+        <div class="game-card-body">
+          <span class="tag">FPS · Battle Royale</span>
+          <h3>Riftfall</h3>
+          <p>100-player warfare across a fractured sky-city. Squad up, drop in, rewrite the map.</p>
+          <button class="btn btn-primary">View Game</button>
+        </div>
+      </article>
+      <article class="game-card" style="--tint:#06b6d4">
+        <div class="game-card-media"></div>
+        <div class="game-card-body">
+          <span class="tag">RPG</span>
+          <h3>Emberlight Saga</h3>
+          <p>An open-world RPG where every choice reshapes the realm.</p>
+          <button class="btn btn-ghost">View Game</button>
+        </div>
+      </article>
+      <article class="game-card" style="--tint:#f43f5e">
+        <div class="game-card-media"></div>
+        <div class="game-card-body">
+          <span class="tag">MOBA</span>
+          <h3>Circuit Break</h3>
+          <p>5v5 cyber-arena combat with rewritable ability trees.</p>
+          <button class="btn btn-ghost">View Game</button>
+        </div>
+      </article>
+      <article class="game-card" style="--tint:#22c55e">
+        <div class="game-card-media"></div>
+        <div class="game-card-body">
+          <span class="tag">Sandbox</span>
+          <h3>Voxel Frontier</h3>
+          <p>Build, survive, and trade in a persistent player-owned universe.</p>
+          <button class="btn btn-ghost">View Game</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">◆ WHY NOVA ARENA</p>
+      <h2>Built For Players, By Players</h2>
+    </div>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <div class="feature-icon">⚡</div>
+        <h3>Zero-Lag Netcode</h3>
+        <p>Sub-20ms matchmaking across 40+ global server regions.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🏆</div>
+        <h3>Ranked Everything</h3>
+        <p>Seasonal ladders, rewards, and verified leaderboards for every title.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🛡️</div>
+        <h3>Fair-Play Engine</h3>
+        <p>ML-driven anti-cheat that keeps every match honest.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🌐</div>
+        <h3>Cross-Platform</h3>
+        <p>PC, console, and mobile — one account, one progression system.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🎨</div>
+        <h3>Deep Customization</h3>
+        <p>Skins, mods, and creator tools to make every game your own.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">💬</div>
+        <h3>Built-In Social</h3>
+        <p>Voice, clans, and party tools baked into every experience.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRAILER -->
+<section class="trailer" id="trailer">
+  <div class="container trailer-inner">
+    <div class="trailer-media" id="trailerMedia">
+      <div class="play-button" id="trailerPlayBtn">▶</div>
+      <span class="trailer-label">SEASON 4 CINEMATIC TRAILER</span>
+    </div>
+  </div>
+</section>
+
+<!-- TOURNAMENTS -->
+<section class="tournaments" id="tournaments">
+  <div class="container">
+    <div class="section-head light">
+      <p class="eyebrow">◆ COMPETE</p>
+      <h2>Upcoming Tournaments</h2>
+    </div>
+    <div class="tournament-list">
+      <div class="tournament-row">
+        <div class="t-game">Riftfall</div>
+        <div class="t-name">World Championship — Qualifiers</div>
+        <div class="t-prize">$250,000</div>
+        <div class="t-date">Sep 14</div>
+        <button class="btn btn-outline btn-sm">Register</button>
+      </div>
+      <div class="tournament-row">
+        <div class="t-game">Circuit Break</div>
+        <div class="t-name">Autumn Invitational</div>
+        <div class="t-prize">$100,000</div>
+        <div class="t-date">Sep 21</div>
+        <button class="btn btn-outline btn-sm">Register</button>
+      </div>
+      <div class="tournament-row">
+        <div class="t-game">Emberlight Saga</div>
+        <div class="t-name">Guild Wars Finals</div>
+        <div class="t-prize">$75,000</div>
+        <div class="t-date">Oct 3</div>
+        <button class="btn btn-outline btn-sm">Register</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMMUNITY / CTA -->
+<section class="community" id="community">
+  <div class="container community-inner">
+    <h2>Join <span class="accent">12 Million+</span> Players Worldwide</h2>
+    <p>Get early access to betas, patch notes, and community tournaments.</p>
+    <form class="signup-form" id="signupForm">
+      <input type="email" placeholder="Enter your email" required aria-label="Email address">
+      <button type="submit" class="btn btn-primary">Join The Arena</button>
+    </form>
+    <div class="social-row">
+      <a href="#" aria-label="Discord">Discord</a>
+      <a href="#" aria-label="Twitch">Twitch</a>
+      <a href="#" aria-label="YouTube">YouTube</a>
+      <a href="#" aria-label="X">X</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <span class="logo"><span class="logo-mark">◆</span> NOVA<span class="accent">ARENA</span></span>
+      <p>A next-gen gaming studio &amp; esports community.</p>
+    </div>
+    <div class="footer-cols">
+      <div>
+        <h4>Games</h4>
+        <a href="#">Riftfall</a>
+        <a href="#">Emberlight Saga</a>
+        <a href="#">Circuit Break</a>
+        <a href="#">Voxel Frontier</a>
+      </div>
+      <div>
+        <h4>Company</h4>
+        <a href="#">About</a>
+        <a href="#">Careers</a>
+        <a href="#">Press</a>
+        <a href="#">Contact</a>
+      </div>
+      <div>
+        <h4>Support</h4>
+        <a href="#">Help Center</a>
+        <a href="#">Fair Play</a>
+        <a href="#">System Requirements</a>
+        <a href="#">Status</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <p>© 2026 Nova Arena. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
